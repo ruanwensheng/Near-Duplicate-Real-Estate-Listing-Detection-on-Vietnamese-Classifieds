@@ -12,8 +12,10 @@ import duckdb
 import pandas as pd
 import streamlit as st
 
-CAND = Path("labels/candidates.csv")
-OUT = Path("labels/pairs.csv")
+import sys
+
+CAND = Path(sys.argv[1]) if len(sys.argv) > 1 else Path("labels/candidates.csv")
+OUT = Path(sys.argv[2]) if len(sys.argv) > 2 else Path("labels/pairs.csv")
 LABELS = {1: "Trùng", 0: "Không trùng", -1: "Không chắc"}
 
 st.set_page_config(page_title="Gán nhãn tin trùng", layout="wide")

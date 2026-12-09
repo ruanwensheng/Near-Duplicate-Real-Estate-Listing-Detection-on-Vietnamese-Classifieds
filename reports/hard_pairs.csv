@@ -1,0 +1,71 @@
+pair_id,type,jaccard,price,size,rooms,toilets,direction,balconydirection,furnishing_sell,property_legal_document,apartment_type,projectid,area_v2,ward,street_name,seller_hash,floornumber,block,unitnumber,location
+3,"type1: low J, duplicate",0.268,diff,same,same,diff,missing,missing,missing,missing,same,diff,same,same,same,same,missing,missing,missing,same
+5,"type2: high J, not duplicate",0.905,same,same,same,same,same,same,diff,same,same,same,same,same,same,same,missing,missing,missing,same
+9,"type2: high J, not duplicate",0.949,diff,same,same,same,missing,missing,missing,same,same,same,same,same,same,same,missing,missing,missing,same
+12,"type2: high J, not duplicate",0.884,same,diff,same,same,missing,missing,missing,same,same,missing,same,same,same,diff,missing,missing,missing,same
+29,"type2: high J, not duplicate",0.727,diff,same,same,diff,missing,missing,missing,diff,same,same,same,same,same,same,missing,missing,missing,same
+44,"type2: high J, not duplicate",0.739,diff,same,same,diff,diff,diff,same,same,same,same,same,diff,diff,same,same,missing,missing,diff
+45,"type2: high J, not duplicate",0.867,same,same,same,same,missing,missing,missing,same,same,same,same,same,same,same,diff,same,missing,same
+77,"type1: low J, duplicate",0.216,same,same,same,same,missing,missing,missing,same,same,same,same,same,same,diff,missing,missing,missing,same
+94,"type1: low J, duplicate",0.264,same,same,same,same,missing,missing,missing,missing,same,same,same,same,same,diff,missing,missing,missing,same
+100,"type2: high J, not duplicate",0.717,diff,same,same,same,missing,missing,same,same,same,same,same,same,same,same,missing,missing,missing,same
+107,"type1: low J, duplicate",0.28,same,diff,same,diff,missing,missing,missing,missing,same,same,same,same,same,same,missing,missing,missing,same
+111,"type2: high J, not duplicate",0.715,diff,diff,diff,same,missing,diff,same,diff,same,diff,same,diff,diff,same,missing,missing,missing,diff
+121,"type1: low J, duplicate",0.244,same,same,same,same,missing,missing,missing,same,same,same,same,same,same,same,missing,missing,missing,same
+122,"type2: high J, not duplicate",0.703,same,diff,same,diff,missing,missing,same,same,same,missing,same,same,diff,same,missing,missing,missing,diff
+124,"type2: high J, not duplicate",0.772,diff,same,same,same,diff,diff,missing,same,same,same,same,same,same,diff,missing,missing,missing,same
+125,"type1: low J, duplicate",0.235,diff,same,same,same,missing,missing,same,missing,same,same,same,same,same,same,missing,missing,missing,same
+135,"type2: high J, not duplicate",0.735,diff,same,same,same,missing,diff,missing,same,same,same,same,same,same,same,missing,missing,missing,same
+146,"type1: low J, duplicate",0.2,same,same,same,missing,missing,missing,same,missing,same,missing,same,same,diff,same,missing,missing,missing,same
+156,"type1: low J, duplicate",0.276,same,same,same,missing,missing,missing,missing,missing,same,missing,same,same,same,same,missing,missing,missing,same
+157,"type2: high J, not duplicate",0.804,same,same,same,same,missing,missing,same,same,same,missing,same,same,same,same,missing,missing,missing,same
+158,"type1: low J, duplicate",0.226,diff,same,same,missing,missing,missing,missing,missing,same,same,same,same,same,diff,missing,missing,missing,same
+164,"type2: high J, not duplicate",0.766,same,same,same,missing,missing,missing,same,missing,same,missing,same,diff,diff,same,missing,missing,missing,diff
+170,"type2: high J, not duplicate",0.829,diff,diff,same,same,missing,missing,missing,same,same,same,same,same,same,same,missing,missing,missing,same
+180,"type1: low J, duplicate",0.228,same,same,same,same,missing,missing,missing,missing,same,same,same,same,same,same,missing,missing,missing,same
+197,"type2: high J, not duplicate",0.933,same,same,same,same,missing,missing,same,same,same,same,same,same,same,same,missing,missing,missing,same
+200,"type1: low J, duplicate",0.231,same,same,same,same,missing,missing,missing,same,same,diff,same,same,diff,same,missing,missing,missing,diff
+222,"type1: low J, duplicate",0.217,same,same,same,missing,missing,missing,same,missing,same,missing,same,diff,diff,same,missing,missing,missing,diff
+229,"type1: low J, duplicate",0.293,same,same,same,same,missing,missing,missing,same,same,same,same,same,same,diff,missing,same,missing,same
+234,"type2: high J, not duplicate",0.825,diff,same,same,missing,missing,missing,diff,same,same,missing,same,same,diff,diff,missing,missing,missing,diff
+240,"type2: high J, not duplicate",0.879,diff,diff,diff,same,missing,missing,missing,same,same,same,same,same,same,same,missing,missing,missing,same
+242,"type2: high J, not duplicate",0.766,same,diff,same,same,missing,missing,missing,same,same,same,same,same,same,same,missing,missing,missing,same
+246,"type2: high J, not duplicate",0.977,diff,same,same,same,missing,missing,missing,missing,same,same,same,same,same,same,missing,missing,missing,same
+255,"type1: low J, duplicate",0.232,same,same,same,same,missing,missing,missing,missing,same,same,same,same,same,same,diff,diff,missing,same
+256,"type1: low J, duplicate",0.118,same,same,same,missing,missing,missing,diff,missing,same,missing,same,same,missing,same,missing,missing,missing,same
+261,"type1: low J, duplicate",0.263,same,same,same,same,diff,diff,same,same,same,same,same,same,same,diff,missing,missing,missing,same
+265,"type2: high J, not duplicate",0.79,diff,same,same,missing,missing,missing,missing,missing,same,same,same,same,same,same,missing,missing,missing,same
+268,"type2: high J, not duplicate",0.836,same,diff,same,same,missing,missing,same,same,same,same,same,same,same,diff,missing,missing,missing,same
+271,"type2: high J, not duplicate",0.861,same,same,same,same,missing,missing,missing,same,same,same,same,same,same,diff,missing,missing,missing,same
+284,"type1: low J, duplicate",0.275,same,same,same,same,missing,missing,diff,same,diff,missing,same,same,same,diff,missing,missing,missing,same
+285,"type2: high J, not duplicate",0.725,diff,same,same,diff,same,same,same,same,same,same,same,same,same,same,same,missing,missing,same
+294,"type1: low J, duplicate",0.205,same,same,same,missing,missing,missing,same,missing,same,missing,same,same,missing,same,missing,missing,missing,same
+304,"type2: high J, not duplicate",0.78,same,diff,same,same,missing,missing,diff,same,same,same,same,same,same,same,diff,diff,missing,same
+305,"type2: high J, not duplicate",0.909,diff,diff,same,same,missing,missing,same,missing,same,missing,same,same,same,same,missing,missing,missing,same
+306,"type2: high J, not duplicate",0.892,diff,same,same,same,same,same,same,same,same,same,same,same,same,same,missing,missing,missing,same
+315,"type2: high J, not duplicate",0.772,diff,same,same,same,diff,diff,missing,same,same,same,same,same,same,same,missing,missing,missing,same
+318,"type2: high J, not duplicate",0.942,same,same,same,same,same,same,same,same,same,same,same,same,same,same,same,same,missing,same
+321,"type2: high J, not duplicate",0.884,same,same,same,same,same,same,same,same,same,same,same,same,same,same,missing,missing,missing,same
+323,"type2: high J, not duplicate",0.874,diff,diff,same,same,missing,missing,missing,same,same,same,same,same,same,same,missing,missing,missing,same
+327,"type2: high J, not duplicate",0.804,same,same,same,missing,missing,missing,same,same,same,same,same,same,same,same,missing,missing,missing,same
+329,"type2: high J, not duplicate",0.853,same,same,same,missing,same,same,diff,same,same,same,same,same,same,same,missing,missing,missing,same
+333,"type2: high J, not duplicate",0.825,diff,same,same,same,missing,missing,same,same,same,same,same,same,same,same,missing,missing,missing,same
+334,"type2: high J, not duplicate",0.794,same,same,same,missing,missing,missing,missing,missing,same,missing,same,diff,diff,same,missing,missing,missing,diff
+335,"type2: high J, not duplicate",0.77,same,same,same,same,missing,missing,missing,missing,same,missing,same,same,diff,diff,missing,missing,missing,diff
+362,"type1: low J, duplicate",0.228,same,same,same,same,same,same,same,same,same,same,same,same,same,same,same,diff,diff,same
+378,"type2: high J, not duplicate",0.914,same,same,same,same,missing,missing,missing,same,same,same,same,same,same,same,same,missing,missing,same
+381,"type2: high J, not duplicate",1.0,same,same,same,same,missing,missing,missing,missing,same,same,same,same,same,diff,missing,missing,missing,same
+384,"type1: low J, duplicate",0.211,same,same,same,same,missing,missing,missing,missing,same,same,same,same,same,diff,missing,missing,missing,same
+399,"type1: low J, duplicate",0.206,diff,same,same,same,missing,missing,same,missing,diff,missing,same,diff,diff,same,missing,missing,missing,diff
+408,"type1: low J, duplicate",0.234,diff,diff,same,same,missing,missing,missing,same,same,diff,same,same,diff,same,missing,missing,missing,diff
+440,"type1: low J, duplicate",0.21,diff,same,same,same,diff,diff,diff,same,same,missing,same,same,same,diff,diff,same,same,same
+450,"type1: low J, duplicate",0.295,diff,same,same,missing,missing,missing,missing,missing,same,same,same,same,same,same,missing,missing,missing,same
+458,"type2: high J, not duplicate",0.797,same,same,same,same,missing,missing,same,same,same,same,same,same,diff,same,missing,same,missing,diff
+463,"type2: high J, not duplicate",0.712,diff,same,same,same,missing,missing,same,same,same,same,same,same,same,same,missing,missing,missing,same
+467,"type2: high J, not duplicate",0.735,diff,diff,same,same,missing,missing,missing,same,same,missing,same,same,same,same,missing,missing,missing,same
+473,"type2: high J, not duplicate",0.823,diff,diff,diff,same,missing,missing,missing,same,same,diff,same,same,same,same,missing,missing,missing,same
+480,"type2: high J, not duplicate",0.905,diff,same,same,same,missing,missing,missing,missing,same,same,same,same,same,same,missing,missing,missing,same
+491,"type2: high J, not duplicate",0.749,diff,same,same,same,diff,diff,same,same,same,diff,same,same,same,same,missing,missing,missing,diff
+494,"type2: high J, not duplicate",0.702,diff,same,same,same,missing,missing,missing,missing,same,same,same,same,same,diff,diff,missing,missing,same
+496,"type2: high J, not duplicate",0.714,diff,same,same,same,missing,missing,same,same,same,missing,same,same,same,same,missing,diff,missing,same
+500,"type2: high J, not duplicate",0.802,same,same,same,same,missing,missing,missing,same,same,same,same,same,same,same,same,diff,missing,same
