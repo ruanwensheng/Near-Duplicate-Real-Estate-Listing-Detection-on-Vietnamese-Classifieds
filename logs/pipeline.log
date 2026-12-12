@@ -1,0 +1,67 @@
+[Sat 12/12/2026 13:04:30.40] dedup\normalize 
+13940 listings; 16.6% had template lines removed
+[Sat 12/12/2026 13:04:38.41] extract\extract 
+               filled_before  filled_after
+floor                  0.174         0.244
+block                  0.143         0.212
+unit                   0.086         0.087
+floor or band          0.174         0.397
+[Sat 12/12/2026 13:04:41.81] dedup\build_index 
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  11%|█         | 21/199 [00:00<00:00, 206.20it/s]Loading weights:  21%|██        | 42/199 [00:00<00:01, 138.57it/s]Loading weights:  29%|██▉       | 58/199 [00:00<00:00, 141.10it/s]Loading weights:  37%|███▋      | 74/199 [00:00<00:00, 147.23it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 368.05it/s]
+Batches:   0%|          | 0/13 [00:00<?, ?it/s]Batches:   8%|▊         | 1/13 [00:18<03:43, 18.61s/it]Batches:  15%|█▌        | 2/13 [00:33<03:03, 16.68s/it]Batches:  23%|██▎       | 3/13 [00:44<02:16, 13.67s/it]Batches:  31%|███       | 4/13 [00:51<01:40, 11.16s/it]Batches:  38%|███▊      | 5/13 [00:58<01:17,  9.68s/it]Batches:  46%|████▌     | 6/13 [01:05<01:00,  8.66s/it]Batches:  54%|█████▍    | 7/13 [01:09<00:44,  7.42s/it]Batches:  62%|██████▏   | 8/13 [01:13<00:31,  6.35s/it]Batches:  69%|██████▉   | 9/13 [01:17<00:22,  5.59s/it]Batches:  77%|███████▋  | 10/13 [01:21<00:15,  5.01s/it]Batches:  85%|████████▍ | 11/13 [01:24<00:08,  4.36s/it]Batches:  92%|█████████▏| 12/13 [01:27<00:03,  3.82s/it]Batches: 100%|██████████| 13/13 [01:28<00:00,  3.15s/it]Batches: 100%|██████████| 13/13 [01:28<00:00,  6.82s/it]
+Ngưỡng 0.394; 13940 embedding (412 mới) -> models\dedup_index.joblib, data\embeddings.parquet
+[Sat 12/12/2026 13:06:51.03] dedup\score_all 
+12209 tin có ứng viên -> 164596 cặp ứng viên -> 4081 cặp trùng (ngưỡng 0.394), liên quan 3724 tin -> data/scored_pairs.parquet
+[Sat 12/12/2026 13:08:36.22] dedup\cluster 
+Cạnh trùng: 4081; cắt 228 cạnh mâu thuẫn (floor 120, block 109, unit 34)
+cc   : 13317 tin -> 10998 căn; 2319 tin dư (17.4%); cụm > 10 tin: 15; cụm >= 4 tin mật độ < 0.5: 33/233
+pivot: 13317 tin -> 11092 căn; 2225 tin dư (16.7%); cụm > 10 tin: 9; cụm >= 4 tin mật độ < 0.5: 10/218
+Số cụm pivot theo kích thước: {'1': 9842, '2': 786, '3': 246, '4-5': 155, '6-10': 54, '>10': 9}
+            size  edges  density
+cluster_id                      
+135279490     18    140     0.92
+135693046     14     54     0.59
+135693504     14     44     0.48
+136026738     13     59     0.76
+136158068     12     53     0.80
+135992116     12     46     0.70
+135370198     11     40     0.73
+135765307     11     55     1.00
+135798001     11     36     0.65
+135846097     10     30     0.67
+[Sat 12/12/2026 13:08:37.73] dedup\dashboard_data 
+
+[region]
+                 tin   can     du  du_cc  gia_m2_truoc  gia_m2_sau  chenh_gia
+region_name                                                                  
+Tp Hồ Chí Minh  9268  7993  0.138  0.145        53.684      54.082     -0.007
+Hà Nội          4022  3082  0.234  0.239        66.385      66.667     -0.004
+
+[district]
+                                   tin   can     du  du_cc  gia_m2_truoc  gia_m2_sau  chenh_gia
+region_name    area_name                                                                       
+Tp Hồ Chí Minh Thành phố Thủ Đức  1853  1605  0.134  0.135        56.667      56.522      0.003
+Hà Nội         Quận Nam Từ Liêm   1122   737  0.343  0.349        67.857      70.000     -0.031
+Tp Hồ Chí Minh Quận Tân Phú        793   648  0.183  0.194        51.111      51.667     -0.011
+               Quận 7              791   693  0.124  0.129        61.364      62.366     -0.016
+               Quận 8              732   615  0.160  0.176        46.667      46.957     -0.006
+
+[project]
+                     tin  can     du  du_cc  gia_m2_truoc  gia_m2_sau  chenh_gia
+project                                                                         
+Vinhomes Grand Park  244  225  0.078  0.078        42.002      41.857      0.003
+Vinhomes Smart City  129  107  0.171  0.202        60.526      61.766     -0.020
+Mizuki Park          114  104  0.088  0.088        58.929      58.929      0.000
+Celadon City         107  104  0.028  0.028        71.250      71.429     -0.003
+The Era Town          77   72  0.065  0.078        34.483      35.342     -0.024
+
+[seller]
+                   tin   can     du  du_cc  gia_m2_truoc  gia_m2_sau  chenh_gia
+seller_hash                                                                    
+4fa18711f8afca79  2730  1876  0.313  0.320        69.643      70.370     -0.010
+edc965d5369222fa    82    76  0.073  0.073        38.542      38.542      0.000
+dca92bb9f51074b7    80    66  0.175  0.175        28.846      29.161     -0.011
+55bc3817d4131176    76    72  0.053  0.053        28.846      28.846      0.000
+39f61b919e61d353    52    51  0.019  0.019        43.927      43.966     -0.001
+[Sat 12/12/2026 13:08:38.97] xong 
