@@ -9,7 +9,7 @@ run_pipeline.bat              :: normalize -> extract -> build_index -> score_al
 streamlit run src\app\app.py  :: demo at http://localhost:8501
 ```
 
-## Results (test split, `reports/classifier_test.csv`)
+## Results 
 
 | Method                | P     | R     | F1    |
 | --------------------- | ----- | ----- | ----- |
