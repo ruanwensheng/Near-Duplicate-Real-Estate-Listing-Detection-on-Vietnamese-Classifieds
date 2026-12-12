@@ -2,8 +2,9 @@
 Lưu những gì cần để chấm 1 tin bất kỳ mà không phải chạy lại cả pipeline.
 
 Input  : data/snapshots/*/*.parquet, data/normalized.parquet (normalize.py),
-         data/pair_features.parquet + labels/pairs.csv (để train model, qua score_all.py)
-Process: 1. Model chính (XGB-small, text + attr): train trên dev, ngưỡng từ out-of-fold, như score_all.py
+         data/pair_features.parquet + labels/pairs.csv (để train model, qua classifier.py)
+Process: 1. Model chính (XGB-small, text + attr): ngưỡng từ out-of-fold trên dev (như classifier.py),
+            rồi train lại trên toàn bộ dev
          2. TF-IDF char 3-5 gram học trên toàn bộ tin, như features.py
          3. Dòng template của từng người đăng, như normalize.py (để chuẩn hoá tin mới cùng cách)
          4. Embedding e5 của mọi tin, lưu theo list_id; lần chạy sau chỉ tính tin chưa có
@@ -18,17 +19,29 @@ from pathlib import Path
 import joblib
 import pandas as pd
 from sentence_transformers import SentenceTransformer
+from sklearn.base import clone
 from sklearn.feature_extraction.text import TfidfVectorizer
 
 sys.path[:0] = ["src/dedup", "src/extract", "src/label"]
-from features import MODEL                                         # noqa: E402
+from classifier import FEATURE_SETS, load, models, oof_proba          # noqa: E402
+from evaluate import best_threshold                                   # noqa: E402
+from features import MODEL                                            # noqa: E402
 from normalize import load_listings, normalize_lines, template_lines  # noqa: E402
-from score_all import train                                        # noqa: E402
+from split import components                                          # noqa: E402
 
+MODEL_NAME, FEATURES = "XGB-small", "text + attr"
 INDEX, EMB = Path("models/dedup_index.joblib"), Path("data/embeddings.parquet")
 
 
 # ---------- Process ----------
+def train():
+    dev = load().query("split == 'dev'").reset_index(drop=True)
+    cols, model = FEATURE_SETS[FEATURES], models()[MODEL_NAME]
+    X, y = dev[cols].astype(float), dev.label
+    t = best_threshold(y, oof_proba(model, X, y, components(dev)))
+    return clone(model).fit(X, y), t, cols
+
+
 def templates() -> dict:
     df = load_listings()
     return template_lines(df.assign(lines=df.body.map(normalize_lines)))

@@ -47,7 +47,7 @@ REPORTS = {"So sánh phương pháp văn bản (dev)": "reports/methods_dev.csv"
 
 
 # ---------- Input ----------
-@st.cache_data
+@st.cache_data(ttl=3600)                 # dữ liệu mới từ pipeline hằng ngày sau tối đa 1 giờ
 def load_listings() -> pd.DataFrame:
     df = duckdb.sql("""
         SELECT list_id, subject, body, price, size AS m2, rooms, region_v2, area_v2, region_name, area_name,
@@ -64,12 +64,12 @@ def load_listings() -> pd.DataFrame:
     return df.set_index("list_id", drop=False)
 
 
-@st.cache_resource
+@st.cache_resource(ttl=3600)
 def load_detector() -> Detector:
     return Detector()
 
 
-@st.cache_data
+@st.cache_data(ttl=3600)
 def load_pairs() -> pd.DataFrame:
     return pd.read_parquet("data/scored_pairs.parquet")
 
