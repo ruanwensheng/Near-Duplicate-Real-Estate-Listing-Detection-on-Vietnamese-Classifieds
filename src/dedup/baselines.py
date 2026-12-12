@@ -72,10 +72,14 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--split", default="dev", choices=["dev", "test"])
     args = ap.parse_args()
-
-    pairs = load_pairs()
+    # 0
+    pairs = load_pairs()   #type df, load 495 pairs, skip 5 unsure, columns: pair_id, id_a, id_b, label, jaccard, split
+    
     listings = load_listings(set(pairs.id_a) | set(pairs.id_b))
-    dev = pairs[pairs.split == "dev"]
+    
+    dev = pairs[pairs.split == "dev"]  # df 245 rows
+
+
     t = best_threshold(dev.label, dev.jaccard)
 
     ev = pairs[pairs.split == args.split].reset_index(drop=True)
